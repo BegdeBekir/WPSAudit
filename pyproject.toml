@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wpsaudit"
+version = "1.0.0"
+description = "Find every access point that announces Wi-Fi Protected Setup and judge it from its WPS element: PIN configuration without lockout, WPS 1.0, unconfigured devices, an active registration window, and the manufacturer, model and serial number it gives away. Listens only — no WPS exchange."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "BegdeBekir"}]
+keywords = ["pentest", "security", "network", "wifi", "wireless", "802.11", "wpa2", "wpa3", "monitor-mode", "pcap", "wps", "pixie-dust", "reaver"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Environment :: Console",
+    "Intended Audience :: Information Technology",
+    "Topic :: Security",
+    "Topic :: System :: Networking",
+]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://github.com/BegdeBekir/WPSAudit"
+Issues = "https://github.com/BegdeBekir/WPSAudit/issues"
+
+[project.scripts]
+wpsaudit = "wpsaudit.cli:main"
+
+[tool.setuptools]
+packages = ["wpsaudit"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
