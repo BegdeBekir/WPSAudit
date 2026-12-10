@@ -4,6 +4,10 @@
 
 **Find every access point that announces Wi-Fi Protected Setup and judge it from its WPS element: PIN configuration without lockout, WPS 1.0, unconfigured devices, an active registration window, and the manufacturer, model and serial number it gives away. Listens only — no WPS exchange.**
 
+![WPSAudit — a real run](docs/demo.svg)
+
+<sub>A real run, recorded for this README — where it ran is in the window title and under [Tested against](#tested-against).</sub>
+
 WPS hands out the network passphrase to anyone who knows an 8-digit PIN — checked in two halves, so at most 11 000
 online attempts, and often recoverable offline in seconds (Pixie-Dust) from weak random numbers in the access point.
 Access points describe their WPS setup in every beacon and probe response; WPSAudit reads that element:
